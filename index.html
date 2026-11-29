@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PlayGrid – Community sports ground booking</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="banner" class="banner" hidden></div>
+<header>
+  <a class="logo" href="#top">Play<b>Grid</b></a>
+  <nav aria-label="Main">
+    <a href="#facilities">Facilities</a><a href="#mine">My bookings</a><a href="#rules">Rules</a><a href="#gov">Government sports links</a>
+    <button class="chip" id="theme" type="button">Theme</button>
+  </nav>
+</header>
+<main id="top">
+<div class="hero">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="in">
+    <h1 id="h1" aria-label="Book your game. Own your turf.">Book your game. Own your turf.</h1>
+    <p>See which community grounds and courts are free, pick a slot, and play. No calls, no clashes, no cost.</p>
+    <div class="row" id="sports" role="group" aria-label="Choose a sport"></div>
+    <div class="row"><a class="btn" href="#facilities">Check availability</a><a class="btn ghost" href="#rules">How fair use works</a></div>
+  </div>
+</div>
+<div class="stats" id="stats"></div>
+<section id="facilities">
+  <h2>Pick a ground</h2><p class="sub">Every slot is one hour and can be held by one person at a time. Free means free right now.</p>
+  <div class="filters" id="filters" role="group" aria-label="Filter by sport"></div>
+  <div class="grid" id="grid"></div>
+</section>
+<section id="mine">
+  <h2>My bookings</h2><p class="sub">Cancel up to 2 hours before the start and the slot opens for someone else straight away.</p>
+  <div class="list" id="mylist"></div>
+</section>
+<section id="admin" hidden>
+  <h2>Admin desk</h2><p class="sub">All bookings. Open a facility, switch on block mode, and tap slots to block them for maintenance or events.</p>
+  <div class="list" id="alllist"></div>
+</section>
+<section id="rules">
+  <h2>Fair use rules</h2><p class="sub">Short rules so everyone gets a turn.</p>
+  <details><summary>How many slots can I hold?</summary><p>Two upcoming bookings at a time, one hour each. Finish or cancel one to book another.</p></details>
+  <details><summary>What if I am late?</summary><p>Arrive on time. After a 10-minute grace period the caretaker may give the slot to a waiting group.</p></details>
+  <details><summary>Can I cancel?</summary><p>Yes, until 2 hours before the start. Cancelled slots become free immediately.</p></details>
+  <details><summary>Looking after the ground</summary><p>Keep the area clean, report damage to the caretaker, and respect the next group.</p></details>
+  <details><summary>Does it cost anything?</summary><p>No. PlayGrid is free, never takes payments and never asks for bank details, OTPs or ID numbers.</p></details>
+</section>
+<section id="gov">
+  <h2>Government sports resources</h2><p class="sub">Official programmes for young athletes. These open the government websites in a new tab.</p>
+  <div class="gov" id="govlist"></div>
+</section>
+</main>
+<footer><span>PlayGrid is a college societal project. It is not affiliated with the Government of India. Sample facilities shown.</span><button class="chip" id="adm" type="button" hidden>Demo: switch admin view</button></footer>
+
+<dialog id="dlg" aria-labelledby="dt"></dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
